@@ -9,7 +9,7 @@ I write C firmware for mobile robots. To debug a control loop, I trace sensor re
 
 ## Selected projects
 
-[MSPM0 (TI Cup)](#vehicle-control-with-mspm0g3507) · [STC32](#inductive-line-following-with-stc32) · [SmartCam](#smartcam-robot-perception-and-validation)&nbsp;·&nbsp;[TinyML&nbsp;(IJET&nbsp;2025)](#gesture-control-with-tinyml)
+[MSPM0 (TI Cup)](#user-content-vehicle-control-with-mspm0g3507) · [STC32](#user-content-inductive-line-following-with-stc32) · [SmartCam](#user-content-smartcam-robot-perception-and-validation)&nbsp;·&nbsp;[TinyML&nbsp;(IJET&nbsp;2025)](#user-content-gesture-control-with-tinyml)
 
 ### [Vehicle control with MSPM0G3507](https://portfolio.spaceflight-usa.com/projects/mspm0/)
 
